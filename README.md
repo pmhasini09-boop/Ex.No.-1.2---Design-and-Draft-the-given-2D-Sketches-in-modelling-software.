@@ -2,7 +2,7 @@
 
 ## Name: Hasini P
 ## Ref.no. : 26018235
-## Date: 13/11/2026
+## Date: 06/11/2026
 
 ## AIM
  To sketch the given drawing with dimensions using fusion 360 tool.
