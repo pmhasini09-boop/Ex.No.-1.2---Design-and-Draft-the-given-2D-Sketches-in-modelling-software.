@@ -89,7 +89,7 @@ All four circles share the origin as their centre.
 
  <img width="1917" height="1012" alt="edm-ex2" src="https://github.com/user-attachments/assets/2d5bbcf8-8557-4bf6-a7e4-c84ed285da95" />
 
-<img width="1013" height="715" alt="edm-ex2 2" src="https://github.com/user-attachments/assets/8c6da463-caf8-4145-9bc2-32e931a587fa" />
+ <img width="1026" height="728" alt="edm-ex1 2d2" src="https://github.com/user-attachments/assets/02187fd5-a9a4-4bb3-bff9-94ab9d575d3b" />
 
   ## RESULT
  
