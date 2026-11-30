@@ -23,6 +23,9 @@
 4. Press L for the Line tool and draw a horizontal and a vertical line through the origin.
 5. Select both lines and turn them into Construction lines (press X).
 
+<img width="617" height="617" alt="EDM (2)" src="https://github.com/user-attachments/assets/3ee899c5-edfd-44d1-bae2-76fc72729e7b" />
+
+
 ### Mark all the centre points
 
 1. Measure from the origin (0,0):
@@ -31,6 +34,8 @@
 4. Bottom circles: (-50, -60) and (50, -60).
 5. Press C for the Circle tool and place each centre point, then fix it with the Sketch Dimension tool (D).
 6. Use the Symmetry or Equal constraint so the left and right sides match.
+
+<img width="1051" height="602" alt="EDM" src="https://github.com/user-attachments/assets/dc224aa9-ab71-4dd9-b5f7-811e8284bd20" />
 
 ###  Draw the centre circles
 
@@ -41,6 +46,8 @@
 5. Big outer ring: R40 = Ø80.
 All four circles share the origin as their centre.
 
+<img width="472" height="432" alt="edm (3)" src="https://github.com/user-attachments/assets/f16d79b0-d8a1-482e-a637-43546ed46581" />
+
 ### Draw one side, then mirror the holes
 
 1. Draw only the top-left corner holes and outer circles: R15 (Ø30) hole and R21 (Ø42) outer circle at (-50, 60). Also draw the left side holes: R15 (Ø30) and R20 (Ø40) at (-70, 0).
@@ -48,6 +55,8 @@ All four circles share the origin as their centre.
 3. Click the Objects box and select the top-left circles and the left side circles. Use a window selection (drag a box) to pick them all together.
 4. Click the Mirror Line box and select the horizontal construction line. This creates the bottom-left circles.
 5. Click OK.
+
+<img width="725" height="510" alt="edm (4)" src="https://github.com/user-attachments/assets/476f293e-1db6-4fe4-9a75-4658e29277b8" />
 
 ###  Draw the tangent lines on one side, then mirror them
 
@@ -81,6 +90,7 @@ All four circles share the origin as their centre.
 4. Enter the thickness (for example 10 mm) and click OK.
 5. Rotate the model to check that all holes and slots are clear.
 
+<img width="157" height="92" alt="edm4" src="https://github.com/user-attachments/assets/9d18348a-1163-4948-9a4b-d73274f6560e" />
 
 ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
